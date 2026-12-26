@@ -8,6 +8,7 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+   
 }
 
 html,body {
@@ -149,6 +150,7 @@ a:hover{
 .section1 .left h1{
     font-size: 85px;
     font-family: "Open Sans", sans-serif;
+    /* background-color: rgb(218, 37, 37); */
 }
 
 .rght {
@@ -631,10 +633,13 @@ h2{
     width: 100%;
     min-height: 100vh;
     padding-right:140px;
-    margin: 70px;
+    /* margin: 70px; */
     /* background-color:green; */
      font-family: "Open Sans", sans-serif;
-     /* background-color: rgb(142, 66, 66); */
+   
+     padding-top: 70px;
+     padding-left: 80px;
+    
 } 
 .hero{
     width: 98%;
@@ -643,6 +648,7 @@ h2{
     transition: 0.5s;
     border-bottom: var(--border);
     /* background-color: red; */
+    /* padding-left: 70px; */
 }
 .boss{
     display: flex;
